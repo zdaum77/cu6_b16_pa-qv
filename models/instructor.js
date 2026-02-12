@@ -4,3 +4,15 @@
     - expertise: (String) - Area of expertise or specialization
     - email: (String) - Contact email for the instructor
 */
+const mongoose = require("mongoose");
+
+const InstructorSchema = mongoose.Schema({
+    name:{
+        type:String,
+        required:true
+    },
+    expertise:{type: String},
+    email:{type: String} 
+})
+
+module.exports = mongoose.model("Instructor", InstructorSchema);
